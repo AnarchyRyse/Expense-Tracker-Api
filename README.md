@@ -94,6 +94,3 @@ run.py          entry point
 - Import expenses from a CSV file
 - Add a Dockerfile
 
-## How it was built
-
-This project was built with AI assistance (Claude). The design decisions above and the tests are meant to be read and understood, not just run.
